@@ -1,0 +1,5 @@
+<resources>
+    <style name="Theme.CalculatorApp" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:colorPrimary">#FF2A00</item>
+    </style>
+</resources>

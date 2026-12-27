@@ -19,6 +19,7 @@ public class MainActivity extends Activity {
             findViewById(id).setOnClickListener(v -> {
                 Button b = (Button) v;
                 if(isNew){ current=""; isNew=false; }
+                if(b.getText().toString().equals(".") && current.contains(".")) return;
                 current += b.getText().toString();
                 tvDisplay.setText(current);
             });
